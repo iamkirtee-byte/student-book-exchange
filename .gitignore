@@ -13,4 +13,6 @@ frontend/.env.local
 !.env.example
 .idea/
 .vscode/
+!.vscode/
+!.vscode/extensions.json
 .DS_Store

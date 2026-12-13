@@ -104,5 +104,6 @@ Search accepts `q`, `type`, `condition`, `page`, `size`, `sort`, and `direction`
 - [Class and method guide](docs/CLASS_GUIDE.md)
 - [Implementation notes](docs/IMPLEMENTATION_NOTES.md)
 - [Postman API collection](postman/BookExchange.postman_collection.json)
+- [Live database demo in VS Code](docs/DATABASE_DEMO.md)
 
 Read the guide alongside the Java source. The best viva preparation is to trace one request from controller to service, repository, database, and notification.
