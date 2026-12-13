@@ -1,0 +1,6 @@
+export { HomePage } from './home'
+export { LoginPage, RegisterPage } from './auth'
+export { ExplorePage, BookDetailPage } from './catalog'
+export { DashboardPage, ListingsPage, BookFormPage } from './student'
+export { RequestsPage, NotificationsPage } from './activity'
+export { AdminPage } from './admin'
